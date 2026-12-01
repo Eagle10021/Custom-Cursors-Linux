@@ -10,6 +10,14 @@ names. Pictures larger than 64 pixels are left out.
 
 Needs Python 3 with GTK 3 (PyGObject), Node 18 or newer, bash and tar.
 
+**From a release:** download `cursorport-lite-*.tar.gz` from the
+[releases page](https://github.com/Eagle10021/Custom-Cursors-Linux/releases), then:
+
+    tar -xzf cursorport-lite-*.tar.gz
+    sh cursorport-lite-*/install.sh
+
+**From the repository:**
+
     sh lite/install.sh
 
 Themes are installed to `~/.icons`, which every X cursor library searches; Debian's does not look in

@@ -23,3 +23,6 @@ cursor_tools.py
 *.tar.gz
 *.xcursor
 cursors/
+
+# Release downloads built by lite/package.sh
+dist/
