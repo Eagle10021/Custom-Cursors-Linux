@@ -51,6 +51,13 @@ If you've ever tried moving your favorite Windows cursors over to Linux, you kno
 
 Set `CURSORPORT_APPLY=0` before either script to install without switching to the theme.
 
+## CursorPort Lite (desktop app)
+
+For computers where the web page is heavy there is a one-window version: choose a pack, check the
+pointers, install. See [`lite/`](lite/README.md).
+
+---
+
 ## Prerequisites
 
 Only the install script needs `win2xcur`. Building in the browser doesn't.
