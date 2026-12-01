@@ -22,6 +22,9 @@ from gi.repository import GdkPixbuf, GLib, Gtk  # noqa: E402
 
 HERE = Path(__file__).resolve().parent
 SIZES = (24, 32, 48, 64)
+# Where themes go: the one personal folder that every X cursor library searches. Some, such as
+# Debian's, do not look in ~/.local/share/icons by themselves.
+ICONS = Path.home() / ".icons"
 
 
 def first_picture(path, wanted=32):
@@ -201,7 +204,7 @@ class Window(Gtk.Window):
         size = self.size.get_active_id()
         script = Path(self.work) / self.theme / "install.sh"
         desk = os.path.exists(os.path.join(os.environ.get("XDG_RUNTIME_DIR", "/tmp"), "sticker-desk.sock"))
-        done = subprocess.run(["bash", str(script)], capture_output=True, text=True, timeout=120,
+        done = subprocess.run(["bash", str(script), str(ICONS)], capture_output=True, text=True, timeout=120,
                               env=dict(os.environ, CURSORPORT_APPLY="0" if desk else "1"))
         if done.returncode:
             self.status.set_text("Installing failed: " + (done.stderr.strip().splitlines() or ["unknown"])[-1])

@@ -12,6 +12,9 @@ Needs Python 3 with GTK 3 (PyGObject), Node 18 or newer, bash and tar.
 
     sh lite/install.sh
 
+Themes are installed to `~/.icons`, which every X cursor library searches; Debian's does not look in
+`~/.local/share/icons`, where the website's `install.sh` puts them unless given a folder.
+
 Under [Sticker Desk](https://github.com/Eagle10021/sticker-desk) the pointer changes at once and
 stays after a restart. On other desktops the theme is installed and applied the way the website's
 `install.sh` does it.
