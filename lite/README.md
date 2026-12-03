@@ -27,5 +27,5 @@ Under [Sticker Desk](https://github.com/Eagle10021/sticker-desk) the pointer cha
 stays after a restart. On other desktops the theme is installed and applied the way the website's
 `install.sh` does it.
 
-*Made with an LLM (Anthropic's Claude), directed and tried out by the owner. No graphics or images were
+*Made with an LLM (Anthropic's Claude), directed and tried out by the owner for lite. No graphics or images were
 generated.*
